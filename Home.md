@@ -1,1 +1,1 @@
-Welcome to the active_model_serializers wiki!
+Welcome to the active_model_serializers wiki!  Wiki's are great!
