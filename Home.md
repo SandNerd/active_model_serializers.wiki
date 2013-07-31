@@ -1,0 +1,1 @@
+Welcome to the active_model_serializers wiki!
