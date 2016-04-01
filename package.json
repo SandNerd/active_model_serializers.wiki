@@ -1,0 +1,12 @@
+{
+  "plugins": {
+    "lint": {
+        "maximum-line-length": 100,
+        "emphasis-marker": "**",
+        "strong-marker": "*"
+    }
+  },
+  "settings": {
+    "gfm": true
+  }
+}
